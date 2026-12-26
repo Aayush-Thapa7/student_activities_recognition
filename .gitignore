@@ -1,0 +1,7 @@
+data/
+venv/
+.venv/
+__pycache__/
+
+local_settings.py
+PROMPT.txt
